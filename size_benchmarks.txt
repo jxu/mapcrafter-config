@@ -1,0 +1,69 @@
+# rdf
+top 498 MB, 291k items
+iso 442 MB, 80k items
+
+with tile width 4:
+top 182 MB, 19k items
+iso 340 MB, 5.5k items
+
+with tile width 4 + optipng:
+top 117 MB
+iso 205 MB
+
+packed repo size: 274 MiB
+
+# build_1.7.9
+top 618 MB, 372k items
+iso 543 MB, 101k items
+
+with tile width 4:
+top 205 MB, 24k items
+iso 412 MB, 6.7k items
+
+with tile width 4 + optipng:
+top 130 MB
+iso 254 MB
+
+packed repo size: 420 MiB
+
+# build_1.12.2
+top 831 MB, 554k items
+iso 703 MB, 149k items
+
+with tile width 4:
+top 267 MB, 35k items
+iso 524 MB, 9.8k items
+
+with tile width 4 + optipng:
+top 175 MB
+iso 326 MB
+
+packed repo size: 324 MiB
+
+# school_1.7.9
+(old crop)
+top 231 MB, 140k items
+iso 195 MB, 40k items
+
+with tile width 4:
+78 MB, 7.9k items
+142 MB, 2.5k items
+
+with tile width 4 + optipng:
+top 50 MB
+iso 89 MB
+
+# school_1.12.2
+(old crop)
+top 721 MB, 546k items
+iso 509 MB, 161k items
+
+with tile width 4:
+top 178 MB, 31k items
+iso 292 MB, 8.8k items
+
+with tile width 4 + optipng:
+top 119 MB
+iso 194 MB
+
+packed repo size: 365 MiB
